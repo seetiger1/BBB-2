@@ -1,8 +1,7 @@
 {
-  "scraped_at": "2026-12-19T07:08:02.329507+00:00",
+  "scraped_at": "2026-12-20T07:16:04.414424+00:00",
   "source_url": "https://www.berlinerbaeder.de/oeffnungszeiten-auf-einem-blick/",
   "dates": [
-    "Sa. 19.12.26",
     "So. 20.12.26",
     "Mo. 21.12.26",
     "Di. 22.12.26",
@@ -15,7 +14,8 @@
     "Di. 29.12.26",
     "Mi. 30.12.26",
     "Do. 31.12.26",
-    "Fr. 01.01.27"
+    "Fr. 01.01.27",
+    "Sa. 02.01.27"
   ],
   "pools": [
     {
@@ -23,15 +23,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-fischerinsel/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:30 - 17:30",
-              "label": "öffentl. Schwimmen mit eingeschränkter Wasserfläche"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -123,6 +114,15 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:30 - 17:30",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
         }
       ]
     },
@@ -131,15 +131,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-tiergarten/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "09:00 - 17:00",
-              "label": "öffentl. Schwimmen mit eingeschränkter Wasserfläche"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -236,6 +227,15 @@
               "label": "öffentl. Schwimmen"
             }
           ]
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "09:00 - 18:00",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
         }
       ]
     },
@@ -244,15 +244,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-mitte-james-simon/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "14:00 - 21:00",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -348,6 +339,15 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "14:00 - 21:00",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
         }
       ]
     },
@@ -356,15 +356,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimm-und-sprunghalle-im-europasportpark-sse/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 18:00",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -481,6 +472,15 @@
               "label": "öffentl. Schwimmen"
             }
           ]
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:00 - 18:00",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
         }
       ]
     },
@@ -489,10 +489,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-thomas-mann-strasse/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
         {
           "date": "So. 20.12.26",
           "times": "geschlossen"
@@ -549,6 +545,10 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": "geschlossen"
         }
       ]
     },
@@ -557,10 +557,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/wellenbad-am-spreewaldplatz/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
         {
           "date": "So. 20.12.26",
           "times": "geschlossen"
@@ -612,6 +608,10 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": "geschlossen"
         }
       ]
     },
@@ -620,15 +620,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-schoeneberg-hans-rosenthal/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "09:00 - 22:00",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -725,6 +716,15 @@
               "label": "öffentl. Schwimmen, Spiel- und Spaßbaden"
             }
           ]
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "09:00 - 22:00",
+              "label": "öffentl. Schwimmen, Spiel- und Spaßbaden"
+            }
+          ]
         }
       ]
     },
@@ -733,10 +733,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-charlottenburg-alte-halle/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
         {
           "date": "So. 20.12.26",
           "times": "geschlossen"
@@ -787,6 +783,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -797,10 +797,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-charlottenburg-neue-halle/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -851,6 +847,10 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": "geschlossen"
         }
       ]
     },
@@ -859,15 +859,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-wilmersdorf-i/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 17:00",
-              "label": "gemischt"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -963,6 +954,15 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:00 - 17:00",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
         }
       ]
     },
@@ -971,10 +971,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-wilmersdorf-ii/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
         {
           "date": "So. 20.12.26",
           "times": "geschlossen"
@@ -1046,6 +1042,10 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": "geschlossen"
         }
       ]
     },
@@ -1055,15 +1055,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-neukoelln/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 22:30",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
-        {
           "date": "So. 20.12.26",
           "times": [
             {
@@ -1154,6 +1145,15 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:00 - 22:30",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
         }
       ]
     },
@@ -1163,10 +1163,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-holzmarktstrasse/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -1217,6 +1213,10 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": "geschlossen"
         }
       ]
     },
@@ -1225,15 +1225,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-anton-saefkow-platz/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 17:00",
-              "label": ""
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -1320,6 +1311,15 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:00 - 17:00",
+              "label": "öffentl. Schwimmen mit eingeschränkter Wasserfläche"
+            }
+          ]
         }
       ]
     },
@@ -1328,15 +1328,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-ernst-thaelmann-park/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 17:00",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -1428,6 +1419,15 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:00 - 17:00",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
         }
       ]
     },
@@ -1436,10 +1436,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-tempelhof/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
         {
           "date": "So. 20.12.26",
           "times": "geschlossen"
@@ -1525,6 +1521,10 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": "geschlossen"
         }
       ]
     },
@@ -1533,15 +1533,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-lankwitz/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 18:30",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -1658,6 +1649,15 @@
               "label": "öffentl. Schwimmen, Spiel- und Spaßbaden"
             }
           ]
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:00 - 18:30",
+              "label": "öffentl. Schwimmen, Spiel- und Spaßbaden"
+            }
+          ]
         }
       ]
     },
@@ -1666,15 +1666,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/kombibad-seestrasse-halle/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 18:00",
-              "label": ""
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -1771,6 +1762,15 @@
               "label": ""
             }
           ]
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "10:00 - 18:00",
+              "label": ""
+            }
+          ]
         }
       ]
     },
@@ -1779,15 +1779,6 @@
       "type": "Hallenbad",
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/kombibad-gropiusstadt-halle/",
       "schedule": [
-        {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "06:30 - 16:00",
-              "label": ""
-            }
-          ]
-        },
         {
           "date": "So. 20.12.26",
           "times": [
@@ -1896,6 +1887,15 @@
               "label": ""
             }
           ]
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "06:30 - 16:00",
+              "label": ""
+            }
+          ]
         }
       ]
     },
@@ -1905,15 +1905,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-baumschulenweg/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "11:00 - 16:30",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -1994,6 +1985,15 @@
         {
           "date": "Fr. 01.01.27",
           "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
+          "times": [
+            {
+              "time": "11:00 - 16:30",
+              "label": "öffentl. Schwimmen, Spiel- und Spaßbaden"
+            }
+          ]
         }
       ]
     },
@@ -2003,10 +2003,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-kreuzberg/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2056,6 +2052,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2066,10 +2066,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-neukoelln/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2119,6 +2115,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2129,10 +2129,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-humboldthain/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2182,6 +2178,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2192,10 +2192,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-olympiastadion/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2245,6 +2241,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2255,10 +2255,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/kinderbad-monbijou/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2308,6 +2304,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2318,10 +2318,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-am-insulaner/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2371,6 +2367,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2381,10 +2381,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-wilmersdorf/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2434,6 +2430,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2444,10 +2444,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/kombibad-seestrasse-sommerbad/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2497,6 +2493,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2507,10 +2507,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-pankow/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2560,6 +2556,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2570,10 +2570,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/sommerbad-mariendorf/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2623,6 +2619,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2633,10 +2633,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/strandbad-wannsee/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": "geschlossen"
-        },
-        {
           "date": "So. 20.12.26",
           "times": "geschlossen"
         },
@@ -2686,6 +2682,10 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": "geschlossen"
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": "geschlossen"
         }
       ]
@@ -2696,15 +2696,6 @@
       "detail_url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-kreuzberg/",
       "schedule": [
         {
-          "date": "Sa. 19.12.26",
-          "times": [
-            {
-              "time": "10:00 - 17:00",
-              "label": "öffentl. Schwimmen"
-            }
-          ]
-        },
-        {
           "date": "So. 20.12.26",
           "times": [
             {
@@ -2794,6 +2785,15 @@
         },
         {
           "date": "Fr. 01.01.27",
+          "times": [
+            {
+              "time": "10:00 - 17:00",
+              "label": "öffentl. Schwimmen"
+            }
+          ]
+        },
+        {
+          "date": "Sa. 02.01.27",
           "times": [
             {
               "time": "10:00 - 17:00",
